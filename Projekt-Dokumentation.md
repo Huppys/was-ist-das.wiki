@@ -1,0 +1,1 @@
+Alle Entscheidungen bezüglich des Projekts und der Projektorganisation werden hier festgehalten. Da ich das Projekt, zum aktuellen Zeitpunkt, allein bearbeite habe ich den Komfort, die Strukturen nach meinen Maßstäben zu gestalten.
