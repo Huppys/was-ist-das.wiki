@@ -1,10 +1,13 @@
 #### Welche Themen werden ein Teil der Arbeitsprobe sein?
 
-* Branch-Management für das VCS `git`
 * Softwareentwicklung für mehrere Zielplattformen (`cross platform`)
     * `JavaScript`, `ES6`, `Typescript`, `Haxe`
     * `WebGL`
     * mobile Endgeräte
+* Projekt-Lebenszyklus
+    * Branch-Management für das VCS `git`
+    * Release-Management
+    * Dependency-Management
 * Automatisierung
     * Continuous Integration
     * Continuous Deployment
