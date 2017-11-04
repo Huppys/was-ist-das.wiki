@@ -1,4 +1,4 @@
-# was-ist-das Wiki
+#### was-ist-das Wiki
 
 Hier werden alle Überlegungen, Entscheidungen und Fortschritte dokumentiert. Im Vordergrund steht dabei der Einblick in die Entscheidungen bezüglich der technischen Aspekte des Projekts.
 
