@@ -20,6 +20,9 @@
 * Server & Services
     * Nodejs
     * RESTful API
+    * Datenbanken
+        * NoSQL
+        * RDBS
 * Cloud-Dienste
     * `EC2-Cluster` auf AWS
 * Sicherheit
