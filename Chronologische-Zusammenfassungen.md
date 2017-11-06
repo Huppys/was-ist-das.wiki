@@ -12,7 +12,9 @@ Mir sind bei der Definition der View-Struktur mehrere Möglichkeiten für Featur
 * Benutzerprofile/Personalisierung: es können mehrere Spiel-Profile angelegt werden, sodass theoretisch mehrere Spieler an einem Gerät zu unterschiedlichen Zeiten spielen können, ohne den Fortschritt anderer Spieler zu überschreiben.
 * i18n: Ich werde überprüfen, ob sich ein machbarer Workflow etablieren lässt, der es mir ermöglicht, Mehrsprachigkeit automatisiert umzusetzen. Das würde die Applikation für mehrere Länder - potenziell Märkte - zugänglich machen.
 * Mehrspieler: Ich kann mir auch einen Mehrspielermodus vorstellen. Das würde natürlich eine Mehrspieler-Lobby für das Matchmaking, asynchrone Kommunikation für den Spielverlauf, möglicherweise einen einfachen Bot und Leaderboards implizieren. 
+* Monetarisierung: Im Prinzip bei jedem Projekt ein Thema, das jedoch in diesem Projekt hinten angestellt wird.
 * Virtual function Bus
 * Bussystem als Application Core
+* Bindings
 
 Ich werde einen Plan für kommende Features anlegen, der lostet, welche Features an welcher Stelle hinzukommen können. Ich werde erstmal mit einer Basisversion der Applikation starten.
